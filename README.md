@@ -19,3 +19,5 @@ Not done yet: nothing has been pushed and DNS is unchanged.
 ## Things to confirm before going live
 - Whether the legal name includes "LLC" (footer says "QuickSilva Analytics, LLC").
 - Wording of the non-GMP notice and service descriptions.
+
+Test site: https://jaredq8825.github.io/quicksilva-site/
